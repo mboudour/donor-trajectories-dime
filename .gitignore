@@ -1,0 +1,6 @@
+.DS_Store
+data/raw/
+data/processed/
+notes/*_files/
+notes/*.tex
+__pycache__/
