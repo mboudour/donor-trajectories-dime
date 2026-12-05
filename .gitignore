@@ -4,3 +4,4 @@ data/processed/
 notes/*_files/
 notes/*.tex
 __pycache__/
+*.docx
